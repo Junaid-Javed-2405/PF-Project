@@ -1,0 +1,21 @@
+Name: Ahmad
+CNIC: 3120365852655
+Difficulty: Hard
+Moves: 30
+Time Taken: 12.63 seconds
+Score: 30
+-----------------------------
+Name: Abdullah
+CNIC: 3120348786905
+Difficulty: Hard
+Moves: 30
+Time Taken: 17.47 seconds
+Score: 30
+-----------------------------
+Name: Fatima
+CNIC: 6754325678543
+Difficulty: Hard
+Moves: 27
+Time Taken: 9.88 seconds
+Score: 27
+-----------------------------

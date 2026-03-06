@@ -1,0 +1,41 @@
+Name: Sara
+CNIC: 3190345678902
+Difficulty: Easy
+Moves: 11
+Time Taken: 5.35 seconds
+Score: 11
+-----------------------------
+Name: Hina
+CNIC: 3578490876542
+Difficulty: Easy
+Moves: 11
+Time Taken: 6.21 seconds
+Score: 11
+-----------------------------
+Name: M. Shahid
+CNIC: 0987678543219
+Difficulty: Easy
+Moves: 12
+Time Taken: 4.57 seconds
+Score: 12
+-----------------------------Name: jj
+CNIC: 3520256315522
+Difficulty: Easy
+Moves: 11
+Time Taken: 7.8 seconds
+Score: 11
+-----------------------------
+Name: jj
+CNIC: 3520256315522
+Difficulty: Easy
+Moves: 12
+Time Taken: 7.54 seconds
+Score: 12
+-----------------------------
+Name: jj
+CNIC: 3520256315522
+Difficulty: Easy
+Moves: 13
+Time Taken: 6.76 seconds
+Score: 13
+-----------------------------

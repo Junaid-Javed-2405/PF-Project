@@ -1,0 +1,28 @@
+Name: JJ
+CNIC: 3120391064137
+Difficulty: Medium
+Moves: 22
+Time Taken: 11.34 seconds
+Score: 22
+-----------------------------
+Name: JJ
+CNIC: 3120391064137
+Difficulty: Medium
+Moves: 30
+Time Taken: 17.89 seconds
+Score: 30
+-----------------------------
+Name: JJ
+CNIC: 3120391064137
+Difficulty: Medium
+Moves: 22
+Time Taken: 9.2 seconds
+Score: 22
+-----------------------------
+Name: Amna Shahid
+CNIC: 1234231278654
+Difficulty: Medium
+Moves: 30
+Time Taken: 14.16 seconds
+Score: 30
+-----------------------------
